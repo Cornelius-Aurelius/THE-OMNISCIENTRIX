@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CORNELIUS AURELIUS — THE OMNISCIENTRIX</title>
+
+<style>
+/* =========================================================
+   U L T I M A T E   O M N I S C I E N T R I X   B R A N D 
+   ========================================================= */
+
+/* BRAND VARIABLES */
+:root {
+  --black: #000;
+  --panel: #060606;
+  --neon: #00eaff;
+  --neon-soft: rgba(0,234,255,0.7);
+  --text: #d9d9d9;
+  --radius: 14px;
+  --shadow: 0 0 32px rgba(0,234,255,0.28);
+  --hero-radius: 20px;
+}
+
+/* RESET */
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  background: var(--black);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+/* =========================================================
+   A N I M A T E D   B A C K G R O U N D   G R I D
+   ========================================================= */
+.bg-grid {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100vh;
+  background-image:
+    linear-gradient(90deg, rgba(0,234,255,0.07) 1px, transparent 1px),
+    linear-gradient(rgba(0,234,255,0.07) 1px, transparent 1px);
+  background-size: 55px 55px;
+  z-index: -1;
+  animation: gridMove 25s linear infinite;
+  opacity: 0.35;
+}
+
+@keyframes gridMove {
+  from { background-position: 0 0; }
+  to { background-position: 600px 600px; }
+}
+
+/* =========================================================
+   3 D   H E R O   +   A N I M A T E D   T I T L E
+   ========================================================= */
+.hero {
+  padding: 160px 20px 140px;
+  text-align: center;
+  position: relative;
+}
+
+.hero h1 {
+  font-size: 72px;
+  font-weight: 900;
+  margin: 0;
+  color: var(--neon);
+  letter-spacing: -1.5px;
+  text-shadow: 0 0 35px var(--neon-soft);
+  animation: glowPulse 5s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+  0% { text-shadow: 0 0 18px var(--neon); }
+  50% { text-shadow: 0 0 42px var(--neon); }
+  100% { text-shadow: 0 0 18px var(--neon); }
+}
+
+.hero h2 {
+  margin-top: 18px;
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--neon);
+  letter-spacing: 3px;
+  opacity: 0.95;
+  text-shadow: 0 0 18px var(--neon-soft);
+}
+
+.hero p {
+  margin-top: 32px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 22px;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+/* Floating emblem */
+.emblem {
+  width: 110px;
+  height: 110px;
+  margin: 25px auto 0;
+  border-radius: 50%;
+  border: 2px solid var(--neon);
+  box-shadow: 0 0 30px var(--neon);
+  animation: floatEmblem 6s ease-in-out infinite;
+}
+
+@keyframes floatEmblem {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-18px); }
+  100% { transform: translateY(0px); }
+}
+
+/* =========================================================
+   S E C T I O N   T I T L E S
+   ========================================================= */
+.section-title {
+  text-align: center;
+  font-size: 38px;
+  font-weight: 700;
+  margin: 90px 0 25px;
+  color: var(--neon);
+  letter-spacing: 1px;
+  text-shadow: 0 0 14px var(--neon-soft);
+}
+
+/* =========================================================
+   G R I D   +   C A R D S
+   ========================================================= */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 32px;
+  padding: 20px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+.card {
+  background: var(--panel);
+  padding: 34px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(0,234,255,0.22);
+  box-shadow: var(--shadow);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.01);
+  border-color: var(--neon);
+  box-shadow: 0 0 42px var(--neon-soft);
+}
+
+.card h3 {
+  margin-top: 0;
+  font-size: 24px;
+  color: var(--neon);
+  font-weight: 700;
+  text-shadow: 0 0 12px var(--neon-soft);
+}
+
+.card a {
+  display: block;
+  margin-top: 12px;
+  color: var(--neon);
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.25s;
+}
+
+.card a:hover {
+  text-shadow: 0 0 12px var(--neon);
+  color: #a9faff;
+}
+
+/* =========================================================
+   A B O U T   S E C T I O N
+   (subtle modern-Da-Vinci positioning)
+   ========================================================= */
+.about {
+  max-width: 1000px;
+  margin: 100px auto 40px;
+  background: var(--panel);
+  padding: 50px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(0,234,255,0.25);
+  box-shadow: 0 0 32px rgba(0,234,255,0.15);
+  line-height: 1.75;
+  font-size: 20px;
+}
+
+.about strong {
+  color: var(--neon);
+  text-shadow: 0 0 12px var(--neon-soft);
+}
+
+/* =========================================================
+   F O O T E R
+   ========================================================= */
+footer {
+  margin-top: 110px;
+  text-align: center;
+  padding: 50px 20px;
+  font-size: 15px;
+  color: var(--neon);
+  opacity: 0.75;
+  border-top: 1px solid rgba(0,234,255,0.18);
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg-grid"></div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="emblem"></div>
+  <h1>CORNELIUS AURELIUS</h1>
+  <h2>THE OMNISCIENTRIX</h2>
+  <p>
+    Unifying physics, awareness, creativity, technology, and human potential  
+    into a single coherent architecture designed to elevate civilization.  
+    A new chapter in polymathic mastery — where knowledge, imagination,  
+    and purpose converge.
+  </p>
+</div>
+
+<!-- ABOUT -->
+<div class="about">
+  <p>
+    <strong>Cornelius Aurelius</strong> is a next-era polymath whose work spans physics,  
+    informational theory, AI systems, cosmology, creativity, psychology,  
+    engineering, philosophy, and human potential.  
+    Whereas historical figures like Leonardo da Vinci unified art and science,
+    Cornelius unifies <strong>all domains</strong> — physical, informational, conceptual,  
+    computational, and creative — under a single universal framework:  
+    <strong>The Omniscientrix.</strong>
+  </p>
+
+  <p>
+    His mission is simple:  
+    <strong>Advance humanity by revealing the deeper structures  
+    that connect consciousness, matter, information, and possibility.</strong>
+  </p>
+</div>
+
+<!-- SECTIONS (same links as before, just elevated) -->
+
+<h2 class="section-title">Great Works</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Omniscientrix Laws</h3>
+    <a href="https://cornelius-aurelius.github.io/Law-of-Informational-Self-Containment/">Law of Informational Self-Containment</a>
+    <a href="https://cornelius-aurelius.github.io/Law_of_Informational_Wave_Collapse/">Law of Informational Wave Collapse</a>
+    <a href="https://cornelius-aurelius.github.io/law_of_informational_gradient_minimization/">Law of Informational Gradient Minimization</a>
+  </div>
+</div>
+
+<h2 class="section-title">Projects & Engines</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Apps & Tools</h3>
+    <a href="https://corneliusaurelius.github.io/money-master-jr/">Money Master JR</a>
+    <a href="https://corneliusaurelius.github.io/resonance-tapper/">Resonance Tapper</a>
+    <a href="https://omni-deck-frontend.onrender.com/">OmniDeck Engine</a>
+  </div>
+
+  <div class="card">
+    <h3>AI Systems</h3>
+    <a href="https://chatgpt.com/g/g-69053ce947ec8191b9ad1abc3fca8f8a-omniscale-asi-prime-edition-2026">OmniScale ASI</a>
+    <a href="https://chatgpt.com/g/g-69080718b09c81918c4f623cda6ec5c5-omnicapital-connect">OmniCapital Connect</a>
+    <a href="https://chatgpt.com/g/g-69168445cb848191ab0e004405e56aa0-why-do-i-pick-the-wrong-men-ai">Relationship AI</a>
+    <a href="https://chatgpt.com/g/g-69169ca457ec8191a691243f6d1d28db-proof-is-king-money-proof-engine">Proof is King Engine</a>
+  </div>
+</div>
+
+<h2 class="section-title">Books & Writing</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Books</h3>
+    <a href="https://www.amazon.co.uk/stores/author/B0FC2XKLX3/allbooks?ingress=0">Amazon Author Page</a>
+    <a href="https://cornelius-aurelius.github.io/BOOKS--/">Books Hub</a>
+  </div>
+
+  <div class="card">
+    <h3>Research & Papers</h3>
+    <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22AURELIUS%2C%20CORNELIUS%22">Zenodo Research Archive</a>
+  </div>
+</div>
+
+<h2 class="section-title">Art & Creativity</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Art</h3>
+    <a href="https://cornelius-aurelius.github.io/AI-ART/">AI Art</a>
+  </div>
+
+  <div class="card">
+    <h3>Shops</h3>
+    <a href="https://www.etsy.com/ca/shop/KronatrixVault?ref=shop-header-name">Etsy — Kronatrix Vault</a>
+  </div>
+</div>
+
+<h2 class="section-title">Personal & Lifestyle</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Personal Works</h3>
+    <a href="https://cornelius-aurelius.github.io/Attractive-Narcissist/">Attractive Narcissist</a>
+    <a href="https://cornelius-aurelius.github.io/SPENCER-AURELIUS/">SPENCER AURELIUS</a>
+    <a href="https://cornelius-aurelius.github.io/WALK-WRAP/">Walk Wrap</a>
+    <a href="https://cornelius-aurelius.github.io/PROOF-IS-KING/">Proof is King</a>
+  </div>
+</div>
+
+<h2 class="section-title">Social Links</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Profiles</h3>
+    <a href="https://www.instagram.com/kronatrix/">Instagram — Kronatrix</a>
+    <a href="https://www.instagram.com/spenceraurelius/">Instagram — Spencer</a>
+    <a href="https://www.instagram.com/cornelius_aurelius_/">Instagram — Cornelius Aurelius</a>
+    <a href="https://uk.linkedin.com/in/spencer-aurelius-404805325">LinkedIn</a>
+  </div>
+</div>
+
+<footer>
+  © 2025 CORNELIUS AURELIUS — THE OMNISCIENTRIX — All Rights Reserved
+</footer>
+
+</body>
+</html>
